@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lastlink - AI-Powered Group Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="LastLink.png" alt="Lastlink Logo" class="logo-img">
+                <span class="logo-text">Lastlink</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#professors">Professors</a>
+                <a href="#about">About</a>
+                <div class="auth-buttons">
+                    <a href="#login" class="btn btn-outline">Log In</a>
+                    <a href="#signup" class="btn btn-primary">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge">Elevate Academic Collaboration</div>
+                    <h1 class="hero-title">Fair, Transparent, Accountable <br><span class="highlight">Group Projects</span></h1>
+                    <p class="hero-tagline">AI-powered task distribution for students and professors. No more free-riders, just fair grades and seamless teamwork.</p>
+                    <div class="hero-actions">
+                        <a href="#get-started" class="btn btn-primary btn-large">Get Started <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        <a href="#demo" class="btn btn-secondary btn-large">View Demo</a>
+                    </div>
+                </div>
+                <div class="hero-glow"></div>
+            </div>
+        </section>
+
+        <!-- Main Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Why choose Lastlink?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="emoji">⚖️</span>
+                        </div>
+                        <h3>AI Task Distribution</h3>
+                        <p>Our intelligent system evaluates project requirements and distributes tasks evenly based on member strengths and academic fair-play constraints.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="emoji">📊</span>
+                        </div>
+                        <h3>Milestone Tracking</h3>
+                        <p>Keep your project on schedule with visual timelines, automated reminders, and real-time updates of team progress across all assigned tasks.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="emoji">✅</span>
+                        </div>
+                        <h3>Contribution Reports</h3>
+                        <p>Generate transparent, data-driven reports for professors detailing exactly who contributed what, ensuring everyone is graded accurately.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Preview Section -->
+        <section class="dashboard-preview">
+            <div class="container">
+                <div class="dashboard-wrapper">
+                    <div class="dashboard-header">
+                        <div class="dash-title">
+                            <h3>CS490: Capstone Project</h3>
+                            <span class="dash-badge">Active</span>
+                        </div>
+                        <div class="dash-avatars">
+                            <div class="avatar">EB</div>
+                            <div class="avatar">JD</div>
+                            <div class="avatar">AM</div>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-grid">
+                        <div class="dash-column">
+                            <h4 class="col-title">To Do</h4>
+                            <div class="task-card">
+                                <span class="task-tag tag-blue">Frontend</span>
+                                <p class="task-title">Design Component Library</p>
+                                <div class="task-footer">
+                                    <span class="task-due text-yellow">Due Today</span>
+                                    <div class="avatar-small">AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dash-column">
+                            <h4 class="col-title">In Progress</h4>
+                            <div class="task-card">
+                                <span class="task-tag tag-purple">Backend</span>
+                                <p class="task-title">Setup API Authentication</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%" data-target="65%"></div>
+                                </div>
+                                <div class="task-footer">
+                                    <span class="task-due">Due: Oct 12</span>
+                                    <div class="avatar-small">JD</div>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <span class="task-tag tag-green">AI Model</span>
+                                <p class="task-title">Train Distribution Weights</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%" data-target="40%"></div>
+                                </div>
+                                <div class="task-footer">
+                                    <span class="task-due">Due: Oct 15</span>
+                                    <div class="avatar-small">EB</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dash-column">
+                            <h4 class="col-title">Review</h4>
+                            <div class="task-card">
+                                <span class="task-tag tag-orange">Research</span>
+                                <p class="task-title">Literature Review Doc</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%" data-target="100%"></div>
+                                </div>
+                                <div class="task-footer">
+                                    <span class="task-due">Submitted</span>
+                                    <div class="avatar-small">AM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-bottom-stats">
+                        <div class="stat">
+                            <span class="stat-value">68%</span>
+                            <span class="stat-label">Project Completion</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">Fair</span>
+                            <span class="stat-label">AI Workload Status</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">5</span>
+                            <span class="stat-label">Days to Milestone</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <img src="LastLink.png" alt="Lastlink Logo" class="logo-img">
+                    <span class="logo-text">Lastlink</span>
+                </a>
+                <p>Empowering students and professors with AI-driven, equitable collaboration tools.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.8c0-1.2-.4-2.2-1-3 2.5-.3 5-1.3 5-5.5 0-1.2-.4-2.2-1.2-3.1.1-.3.5-1.5-.1-3.1 0 0-1-.3-3.3 1.2-1-.3-2.1-.4-3.2-.4s-2.2.1-3.2.4C4.3 2 3.3 2 3.3 2c-.6 1.6-.2 2.8-.1 3.1-.8.9-1.2 1.9-1.2 3.1 0 4.2 2.5 5.2 5 5.5-.6.5-1 1.4-1 2.8V21"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Case Studies</a>
+                </div>
+                <div class="link-group">
+                    <h4>Resources</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">API Documentation</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Partner Universities</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Lastlink Inc. All rights reserved.</p>
+            <p class="university-note">Trusted by top academic institutions worldwide.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
